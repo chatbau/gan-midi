@@ -1,0 +1,19 @@
+{
+  "name": "gan-midi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "gan-web-bluetooth": "^3.0.2"
+  },
+  "devDependencies": {
+    "vite": "^7.3.0"
+  }
+}
